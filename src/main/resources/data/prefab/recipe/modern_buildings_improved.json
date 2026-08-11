@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Modern Buildings",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Modern Buildings"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Modern Buildings"
+    }
+  ],
+  "group": "Modern Buildings",
+  "pattern": [
+    "a a",
+    "bbb",
+    "cdc"
+  ],
+  "key": {
+    "a": "#c:double_compressed_lights",
+    "b": "#c:double_compressed_stone",
+    "c": "#c:storage_blocks/iron",
+    "d": "#c:double_compressed_quartz_crete"
+  },
+  "result": {
+    "id": "prefab:item_modern_buildings_improved",
+    "count": 1
+  }
+}

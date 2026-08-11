@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Magic Temple",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Magic Temple"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Magic Temple"
+    }
+  ],
+  "group": "Magic Temple",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "aaa"
+  ],
+  "key": {
+    "a": "prefab:item_bundle_of_timber",
+    "b": "minecraft:brewing_stand",
+    "c": "minecraft:enchanting_table",
+    "d": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "prefab:item_magic_temple",
+    "count": 1
+  }
+}

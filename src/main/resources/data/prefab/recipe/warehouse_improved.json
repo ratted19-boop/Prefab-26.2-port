@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Improved Warehouse",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Improved Warehouse"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Improved Warehouse"
+    }
+  ],
+  "group": "Improved Warehouse",
+  "pattern": [
+    "aba",
+    "aca",
+    "ded"
+  ],
+  "key": {
+    "a": "#c:double_compressed_stone",
+    "b": "prefab:item_upgrade",
+    "c": "prefab:item_compressed_chest",
+    "d": "#c:double_compressed_lights",
+    "e": "#c:triple_compressed_stone"
+  },
+  "result": {
+    "id": "prefab:item_warehouse_improved",
+    "count": 1
+  }
+}

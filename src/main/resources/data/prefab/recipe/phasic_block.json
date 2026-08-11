@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Phasic Block",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Phasic Block"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Phasic Block"
+    }
+  ],
+  "group": "Phasic Block",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:stone",
+    "b": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "prefab:block_phasic",
+    "count": 1
+  }
+}

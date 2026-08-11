@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "House",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "House"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "House"
+    }
+  ],
+  "group": "House",
+  "pattern": [
+    "abc",
+    "ded",
+    "fff"
+  ],
+  "key": {
+    "a": "minecraft:crafting_table",
+    "b": "minecraft:clock",
+    "c": "minecraft:furnace",
+    "d": "#c:compressed_stone",
+    "e": "#minecraft:beds",
+    "f": "prefab:item_bundle_of_timber"
+  },
+  "result": {
+    "id": "prefab:item_house",
+    "count": 1
+  }
+}

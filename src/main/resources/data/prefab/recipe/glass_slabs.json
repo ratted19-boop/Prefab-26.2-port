@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Glass Slabs",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Glass Slabs"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Glass Slabs"
+    }
+  ],
+  "group": "Glass Slabs",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": "#c:glass_blocks"
+  },
+  "result": {
+    "id": "prefab:block_glass_slab",
+    "count": 2
+  }
+}

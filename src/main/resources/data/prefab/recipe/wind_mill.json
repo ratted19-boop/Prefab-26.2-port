@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Windmill",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Windmill"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Windmill"
+    }
+  ],
+  "group": "Windmill",
+  "pattern": [
+    " a ",
+    "aba",
+    "cad"
+  ],
+  "key": {
+    "a": "prefab:item_bundle_of_timber",
+    "b": "#c:triple_compressed_stone",
+    "c": "#c:double_compressed_dirt",
+    "d": "minecraft:hay_block"
+  },
+  "result": {
+    "id": "prefab:item_wind_mill",
+    "count": 1
+  }
+}

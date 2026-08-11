@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "configName": "Ton of Timber",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Ton of Timber"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Ton of Timber"
+    }
+  ],
+  "group": "Ton of Timber",
+  "ingredients": [
+    "prefab:item_ton_of_timber"
+  ],
+  "result": {
+    "id": "prefab:item_heap_of_timber",
+    "count": 9
+  }
+}

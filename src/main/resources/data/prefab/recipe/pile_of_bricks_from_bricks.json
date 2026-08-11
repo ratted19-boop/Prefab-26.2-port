@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Pile of Bricks",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Pile of Bricks"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Pile of Bricks"
+    }
+  ],
+  "group": "Pile of Bricks",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:brick"
+  },
+  "result": {
+    "id": "prefab:item_pile_of_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Nether Gate",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Nether Gate"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Nether Gate"
+    }
+  ],
+  "group": "Nether Gate",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": "#c:double_compressed_stone",
+    "b": "#c:compressed_obsidian",
+    "c": "minecraft:flint_and_steel"
+  },
+  "result": {
+    "id": "prefab:item_nether_gate",
+    "count": 1
+  }
+}

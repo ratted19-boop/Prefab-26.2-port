@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Watch Tower",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Watch Tower"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Swift Watch Tower"
+    }
+  ],
+  "group": "Watch Tower",
+  "pattern": [
+    "bbb",
+    "cbd",
+    "cad"
+  ],
+  "key": {
+    "a": "#c:compressed_stone",
+    "b": "#c:double_compressed_stone",
+    "c": "#c:storage_blocks/iron",
+    "d": "#c:storage_blocks/copper"
+  },
+  "result": {
+    "id": "prefab:item_watch_tower",
+    "count": 1
+  }
+}

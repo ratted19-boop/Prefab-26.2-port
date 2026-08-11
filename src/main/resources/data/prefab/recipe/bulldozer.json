@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Bulldozer",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Bulldozer"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Bulldozer"
+    }
+  ],
+  "group": "Bulldozer",
+  "pattern": [
+    "a a",
+    "bab",
+    " b "
+  ],
+  "key": {
+    "a": "minecraft:diamond_pickaxe",
+    "b": "minecraft:diamond_shovel"
+  },
+  "result": {
+    "id": "prefab:item_bulldozer",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Bunch of Eggs",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Bunch of Eggs"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Bunch of Eggs"
+    }
+  ],
+  "group": "Bunch of Eggs",
+  "pattern": [
+    "CCC",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "A": "prefab:item_clutch_of_eggs",
+    "B": "prefab:item_wooden_crate",
+    "C": "minecraft:paper"
+  },
+  "result": {
+    "id": "prefab:item_carton_of_eggs",
+    "count": 1
+  }
+}

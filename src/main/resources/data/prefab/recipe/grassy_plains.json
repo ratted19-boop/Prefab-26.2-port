@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Grassy Plains",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Grassy Plains"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Grassy Plains"
+    }
+  ],
+  "group": "Grassy Plains",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "ccc"
+  ],
+  "key": {
+    "a": "minecraft:short_grass",
+    "b": "#c:compressed_dirt",
+    "c": "#c:double_compressed_dirt"
+  },
+  "result": {
+    "id": "prefab:item_grassy_plain",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:smelting",
+  "group": "Quartz-Crete",
+  "configName": "Quartz-Crete",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Quartz-Crete"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Quartz-Crete"
+    }
+  ],
+  "category": "blocks",
+  "ingredient": "prefab:block_quartz_crete",
+  "result": {
+    "id": "prefab:block_quartz_crete_smooth",
+    "Count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

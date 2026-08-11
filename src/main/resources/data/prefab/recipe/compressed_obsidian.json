@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Compressed Obsidian",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Compressed Obsidian"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Compressed Obsidian"
+    }
+  ],
+  "group": "Compressed Obsidian",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "prefab:block_compressed_obsidian",
+    "count": 1
+  }
+}

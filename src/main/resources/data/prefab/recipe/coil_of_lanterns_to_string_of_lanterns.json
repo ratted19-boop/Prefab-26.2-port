@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "configName": "Paper Lantern",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Paper Lantern"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Paper Lantern"
+    }
+  ],
+  "group": "Paper Lantern",
+  "ingredients": [
+    "prefab:item_coil_of_lanterns"
+  ],
+  "result": {
+    "id": "prefab:item_string_of_lanterns",
+    "count": 9
+  }
+}

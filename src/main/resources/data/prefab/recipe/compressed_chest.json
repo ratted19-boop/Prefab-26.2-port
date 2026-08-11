@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Compressed Chest",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Compressed Chest"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Compressed Chest"
+    }
+  ],
+  "group": "Compressed Chest",
+  "pattern": [
+    "###",
+    "#a#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:chest",
+    "a": "minecraft:ender_chest"
+  },
+  "result": {
+    "id": "prefab:item_compressed_chest",
+    "count": 1
+  }
+}

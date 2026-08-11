@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Defense Bunker",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Defense Bunker"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Defense Bunker"
+    }
+  ],
+  "group": "Defense Bunker",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aaa"
+  ],
+  "key": {
+    "a": "#c:storage_blocks/iron",
+    "b": "#c:double_compressed_lights",
+    "c": "#c:triple_compressed_stone",
+    "d": "#c:double_compressed_obsidian"
+  },
+  "result": {
+    "id": "prefab:item_defense_bunker",
+    "count": 1
+  }
+}

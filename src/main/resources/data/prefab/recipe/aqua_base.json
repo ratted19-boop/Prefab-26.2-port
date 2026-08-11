@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Aqua Base",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Aqua Base"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Aqua Base"
+    }
+  ],
+  "group": "Aqua Base",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ede"
+  ],
+  "key": {
+    "a": "#c:glass_blocks",
+    "b": "#c:compressed_stone",
+    "c": "minecraft:sea_lantern",
+    "d": "#c:double_compressed_lights",
+    "e": "#c:triple_compressed_stone"
+  },
+  "result": {
+    "id": "prefab:item_aqua_base",
+    "count": 1
+  }
+}

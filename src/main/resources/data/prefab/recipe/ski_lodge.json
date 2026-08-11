@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Ski Lodge",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Ski Lodge"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Ski Lodge"
+    }
+  ],
+  "group": "Ski Lodge",
+  "pattern": [
+    "aca",
+    "cfc",
+    "bed"
+  ],
+  "key": {
+    "a": "minecraft:snow_block",
+    "b": "#c:double_compressed_lights",
+    "c": "prefab:item_bundle_of_timber",
+    "d": "#c:double_compressed_dirt",
+    "e": "#c:triple_compressed_stone",
+    "f": "minecraft:blue_ice"
+  },
+  "result": {
+    "id": "prefab:item_ski_lodge",
+    "count": 1
+  }
+}

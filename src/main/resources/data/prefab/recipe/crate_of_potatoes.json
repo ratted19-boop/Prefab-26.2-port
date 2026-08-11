@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Bunch of Potatoes",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Bunch of Potatoes"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Bunch of Potatoes"
+    }
+  ],
+  "group": "Bunch of Potatoes",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "prefab:item_bunch_of_potatoes",
+    "B": "prefab:item_wooden_crate"
+  },
+  "result": {
+    "id": "prefab:item_crate_of_potatoes",
+    "count": 1
+  }
+}

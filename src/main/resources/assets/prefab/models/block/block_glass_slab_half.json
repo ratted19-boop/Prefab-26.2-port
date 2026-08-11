@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "block/glass",
+    "top": "block/glass",
+    "side": "block/glass"
+  },
+  "render_type": "cutout"
+}

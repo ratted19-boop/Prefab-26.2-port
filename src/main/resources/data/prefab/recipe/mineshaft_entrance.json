@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Mineshaft Entrance",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Mineshaft Entrance"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Mineshaft Entrance"
+    }
+  ],
+  "group": "Mineshaft Entrance",
+  "pattern": [
+    "aba",
+    "cdc",
+    "bbb"
+  ],
+  "key": {
+    "a": "minecraft:iron_pickaxe",
+    "b": "prefab:item_bundle_of_timber",
+    "c": "#c:compressed_stone",
+    "d": "#minecraft:beds"
+  },
+  "result": {
+    "id": "prefab:item_mineshaft_entrance",
+    "count": 1
+  }
+}

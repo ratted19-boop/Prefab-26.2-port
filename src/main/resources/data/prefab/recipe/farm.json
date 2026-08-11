@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Farm",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Farm"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Farm"
+    }
+  ],
+  "group": "Farm",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ded"
+  ],
+  "key": {
+    "a": "minecraft:wheat_seeds",
+    "b": "prefab:item_bundle_of_timber",
+    "c": "#c:compressed_dirt",
+    "d": "#minecraft:wool",
+    "e": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "prefab:item_farm",
+    "count": 1
+  }
+}

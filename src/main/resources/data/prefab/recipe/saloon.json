@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Saloon",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Saloon"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Saloon"
+    }
+  ],
+  "group": "Saloon",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "aaa"
+  ],
+  "key": {
+    "a": "prefab:item_bundle_of_timber",
+    "b": "#c:glass_blocks",
+    "c": "minecraft:brewing_stand",
+    "d": "minecraft:note_block"
+  },
+  "result": {
+    "id": "prefab:item_saloon",
+    "count": 1
+  }
+}

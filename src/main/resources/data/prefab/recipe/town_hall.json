@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Town Hall",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Town Hall"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Town Hall"
+    }
+  ],
+  "group": "Town Hall",
+  "pattern": [
+    "bab",
+    "ded",
+    "c c"
+  ],
+  "key": {
+    "a": "prefab:item_ton_of_timber",
+    "b": "#c:double_compressed_stone",
+    "c": "#c:double_compressed_dirt",
+    "d": "#c:double_compressed_lights",
+    "e": "prefab:item_heap_of_timber"
+  },
+  "result": {
+    "id": "prefab:item_town_hall",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "configName": "Light Switch",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Light Switch"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Light Switch"
+    }
+  ],
+  "group": "Light Switch",
+  "ingredients": [
+    "minecraft:ink_sac",
+    "minecraft:stone_button",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "prefab:block_light_switch",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Instant Bridge",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Instant Bridge"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Instant Bridge"
+    }
+  ],
+  "group": "Instant Bridge",
+  "pattern": [
+    "aba",
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:torch",
+    "b": "#c:double_compressed_stone"
+  },
+  "result": {
+    "id": "prefab:item_instant_bridge",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Bunch of Beets",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Bunch of Beets"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Bunch of Beets"
+    }
+  ],
+  "group": "Bunch of Beets",
+  "pattern": [
+    "AAA",
+    "A A",
+    "AAA"
+  ],
+  "key": {
+    "A": "minecraft:beetroot"
+  },
+  "result": {
+    "id": "prefab:item_bunch_of_beets",
+    "count": 1
+  }
+}

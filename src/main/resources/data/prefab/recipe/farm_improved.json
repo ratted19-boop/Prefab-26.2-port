@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Moderate Farm",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Moderate Farm"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Moderate Farm"
+    }
+  ],
+  "group": "Moderate Farm",
+  "pattern": [
+    "aba",
+    "cdc",
+    "ebe"
+  ],
+  "key": {
+    "a": "prefab:item_heap_of_timber",
+    "b": "#c:compressed_stone",
+    "c": "#c:double_compressed_dirt",
+    "d": "minecraft:water_bucket",
+    "e": "prefab:item_pile_of_bricks"
+  },
+  "result": {
+    "id": "prefab:item_farm_improved",
+    "count": 1
+  }
+}

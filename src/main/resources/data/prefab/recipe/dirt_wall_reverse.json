@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Dirt Recipes",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Dirt Recipes"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Dirt Recipes"
+    }
+  ],
+  "group": "Dirt Recipes",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": "prefab:block_dirt_wall"
+  },
+  "result": {
+    "id": "minecraft:dirt",
+    "count": 1
+  }
+}

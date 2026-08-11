@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Advanced Farm",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Advanced Farm"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Advanced Farm"
+    }
+  ],
+  "group": "Advanced Farm",
+  "pattern": [
+    "abc",
+    "ddd",
+    "efe"
+  ],
+  "key": {
+    "a": "prefab:item_ton_of_timber",
+    "b": "#c:compressed_lights",
+    "c": "prefab:item_pallet_of_bricks",
+    "d": "#c:double_compressed_dirt",
+    "e": "#c:double_compressed_stone",
+    "f": "prefab:item_compressed_chest"
+  },
+  "result": {
+    "id": "prefab:item_farm_advanced",
+    "count": 1
+  }
+}

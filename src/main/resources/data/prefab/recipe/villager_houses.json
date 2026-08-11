@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Villager Houses",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Villager Houses"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Villager Houses"
+    }
+  ],
+  "group": "Villager Houses",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "bbb"
+  ],
+  "key": {
+    "a": "prefab:item_bundle_of_timber",
+    "b": "#c:compressed_stone"
+  },
+  "result": {
+    "id": "prefab:item_villager_houses",
+    "count": 1
+  }
+}

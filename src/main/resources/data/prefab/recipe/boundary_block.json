@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Boundary Block",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Boundary Block"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Boundary Block"
+    }
+  ],
+  "group": "Boundary Block",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "#c:glass_blocks",
+    "b": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "prefab:block_boundary",
+    "count": 1
+  }
+}

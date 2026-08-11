@@ -1,0 +1,24 @@
+package com.prefab.structures.config.enums;
+
+public class MineshaftEntranceOptions extends BaseOption {
+    public static MineshaftEntranceOptions Default = new MineshaftEntranceOptions(
+            "item.prefab.mineshaft.entrance",
+            "assets/prefab/structures/mineshaft_entrance.gz",
+            "textures/gui/mineshaft_entrance.png",
+            true,
+            false);
+
+    protected MineshaftEntranceOptions(String translationString,
+                                       String assetLocation,
+                                       String pictureLocation,
+                                       boolean hasBedColor,
+                                       boolean hasGlassColor) {
+        super(
+                translationString,
+                assetLocation,
+                pictureLocation,
+                hasBedColor,
+                hasGlassColor);
+    }
+
+}

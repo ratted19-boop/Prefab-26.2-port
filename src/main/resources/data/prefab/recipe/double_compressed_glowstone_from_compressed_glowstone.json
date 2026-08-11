@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Compressed Glowstone",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Compressed Glowstone"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Compressed Glowstone"
+    }
+  ],
+  "group": "Compressed Glowstone",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:compressed_glow_stone"
+  },
+  "result": {
+    "id": "prefab:block_double_compressed_glowstone",
+    "count": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "configName": "Upgrade",
+  "fabric:load_conditions": [
+    {
+      "condition": "prefab:recipe_enabled",
+      "configName": "Upgrade"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "prefab:recipe_enabled",
+      "value": "Upgrade"
+    }
+  ],
+  "group": "Upgrade",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:bookshelf",
+    "b": "minecraft:brewing_stand",
+    "c": "minecraft:enchanting_table",
+    "d": "minecraft:anvil"
+  },
+  "result": {
+    "id": "prefab:item_upgrade",
+    "count": 1
+  }
+}
